@@ -27,7 +27,7 @@ export const site = {
   github: 'https://github.com/musahibpasha',
   githubUsername: 'musahibpasha',
   linkedin: 'https://www.linkedin.com/in/mohammad-musahib-pasha-04792425b/',
-  resume: '/Mohammad_Musahib_Pasha_Resume_1.pdf',
+  resume: '/Mohammad_Musahib_Pasha_Resume.pdf',
   deloitteForageCertificateUrl:
     'https://theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_ki3cp855nizqwGNam_1766216336103_completion_certificate.pdf',
   pythonBasicsPdfPath: '/python%20basics.pdf',
