@@ -94,6 +94,28 @@ export type PortfolioProject = {
 
 export const portfolioProjects: readonly PortfolioProject[] = [
   {
+    title: 'CareerPilot AI',
+    category: 'AI-Powered Job Search & Application Assistant',
+    description:
+      'A job-search workspace for discovering opportunities, comparing roles with your profile, analyzing resumes, preparing application materials, and tracking progress. AI assists with preparation while users review materials and submit applications themselves.',
+    tech: ['React', 'TypeScript', 'FastAPI', 'MongoDB', 'Firebase', 'OpenRouter'],
+    features: [
+      'Job discovery and saving',
+      'Explainable job matching',
+      'Resume analysis and extraction',
+      'Resume and cover-letter drafts',
+      'Application preparation and tracking',
+      'Recruiter candidate management',
+      'Human-reviewed applications',
+    ],
+    github: 'https://github.com/musahibpasha/careerpilot-ai',
+    live: 'https://careerpilot-ai-psi-three.vercel.app/',
+    liveLabel: 'Open CareerPilot',
+    accent: 'from-indigo-500/30 to-violet-500/15',
+    initials: 'CP',
+    render: 'dashboard',
+  },
+  {
     title: 'WebGuard',
     category: 'AI-Powered Website Testing Platform',
     description:
