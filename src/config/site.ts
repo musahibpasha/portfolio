@@ -94,7 +94,7 @@ export type PortfolioProject = {
 
 export const portfolioProjects: readonly PortfolioProject[] = [
   {
-    title: 'CareerPilot AI',
+    title: 'ThoughtLabs CoPilot',
     category: 'AI-Powered Job Search & Application Assistant',
     description:
       'A job-search workspace for discovering opportunities, comparing roles with your profile, analyzing resumes, preparing application materials, and tracking progress. AI assists with preparation while users review materials and submit applications themselves.',

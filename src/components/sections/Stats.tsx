@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion'
 
 const stats = [
-  { n: '5+', l: 'Certifications' },
-  { n: '2', l: 'Degrees · BCA & MCA' },
-  { n: '1', l: 'Internship · ThoughtBot' },
+  { n: '4', l: 'Certifications' },
+  { n: '2', l: 'Degree programs · BCS & MCA' },
+  { n: '2', l: 'Professional roles' },
 ]
 
 export function Stats() {

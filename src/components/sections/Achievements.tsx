@@ -3,9 +3,14 @@ import { Em, Header } from '../ui/Header'
 
 const achievements = [
   {
+    title: 'NextGen Club Hackathon',
+    tag: 'Winner · 1st Place',
+    text: 'Won 1st Place at the St. Claret College NextGen Club Hackathon 2026.',
+  },
+  {
     title: 'Co-Lab',
-    tag: 'Hackathon',
-    text: 'Winner / 1st Place — student collaboration platform focused on skill-based team building and project discovery.',
+    tag: 'AXA-Sponsored Hackathon',
+    text: 'Winner at the AXA-sponsored hackathon for pitching a collaboration platform for students and professionals.',
   },
   {
     title: 'Deloitte Data Analytics Job Simulation',

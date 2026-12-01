@@ -4,6 +4,19 @@ import { Em, Header } from '../ui/Header'
 
 const items = [
   {
+    title: 'Full-Stack Developer',
+    company: 'ThoughtLabs',
+    period: 'Oct 2026 – Nov 2026',
+    detail: 'Built a recruiter workspace that combines candidate onboarding, resume parsing, AI-assisted application workflows, and explainable job matching.',
+    points: [
+      'Built the React and TypeScript frontend with a FastAPI and MongoDB backend.',
+      'Implemented Firebase authentication, verified-email checks, and per-user data isolation.',
+      'Added PDF/DOCX resume uploads, AI parsing, application tracking, and PDF export.',
+      'Developed explainable 0–100 job matching behind a human-approved workflow.',
+      'Added server-side safeguards and automated backend tests with pytest.',
+    ],
+  },
+  {
     title: 'Junior Web Developer Intern',
     company: 'ThoughtBot',
     period: 'Feb 2025 – Mar 2025',
@@ -25,7 +38,7 @@ export function Experience() {
         <Header
           eyebrow="Experience"
           title={<>Professional <Em>experience</Em></>}
-          sub="A focused internship experience in a real web development workflow."
+          sub="Product engineering experience across full-stack development and real-world web workflows."
           cta={{ label: 'Download resume', href: site.resume }}
         />
 
